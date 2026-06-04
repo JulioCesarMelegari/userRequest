@@ -1,0 +1,9 @@
+{
+  "properties": [
+    {
+      "name": "chunkSize",
+      "type": "java.lang.Integer",
+      "description": "Quantidade de registros processados por chunk."
+    }
+  ]
+}
